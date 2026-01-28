@@ -1,0 +1,13 @@
+.container {
+  border: 1pc solid black;
+  padding: 20px;
+  /*width: 100%;*/
+  display: flex;
+  flex-direction: column;
+  .containerWithImage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}

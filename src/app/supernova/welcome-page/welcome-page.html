@@ -1,0 +1,16 @@
+<div class="welcomePageContainer">
+  <div class="messageWithLaunch">
+    <div class="welcomeMessage">
+      Welcome to Supernova
+    </div>
+    <button>LAUNCH SUPERNOVA APP</button>
+  </div>
+  <button (click)="onArrowDown()">arrow down</button>
+  @if(contentVisible()) {
+    <div class="contentContainer">
+      <app-supernova-content class='blackHole' [type]="'blackhole'"></app-supernova-content>
+      <app-supernova-content class='token' [type]="'token'"></app-supernova-content>
+      <app-supernova-content class='token' [type]="'token'" [withLaunchButton]="false"></app-supernova-content>
+    </div>
+  }
+</div>

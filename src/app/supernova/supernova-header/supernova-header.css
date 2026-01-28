@@ -1,0 +1,17 @@
+.mainHeader {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  height: 36px;
+  .tabsContainer {
+    display: flex;
+    gap: 5px;
+    div {
+      border: 1px solid grey;
+      padding: 5px;
+    }
+    .selected {
+      background: rgba(128, 97, 97, 0.58);
+    }
+  }
+}

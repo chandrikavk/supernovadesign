@@ -1,0 +1,11 @@
+<div class="mainHeader">
+  <div class="superNova">
+    SUPERNOVA
+  </div>
+  <div class="tabsContainer">
+    @for(tab of tabsList(); track tab.id) {
+      <div [ngClass]="{selected: tab.selected}">{{tab.label}}</div>
+    }
+  </div>
+  <button>connect</button>
+</div>
